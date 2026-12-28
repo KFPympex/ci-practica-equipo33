@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Claves y configuración local (nunca se suben)
+.env
+.env.*
+!.env.example
+
+# Resultados de las pruebas
+.pytest_cache/
+.coverage
+coverage.xml
+test-results.xml
+htmlcov/
